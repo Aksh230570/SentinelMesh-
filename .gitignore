@@ -16,3 +16,6 @@ data/knowledge/chroma/
 .DS_Store
 .vscode/
 .idea/
+
+data/knowledge/mitre_attack/*.json
+data/knowledge/nvd/*.xz

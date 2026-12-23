@@ -1,0 +1,24 @@
+{
+  "rows_train": 173668,
+  "rows_test": 43417,
+  "n_features": 70,
+  "seed": 42,
+  "random_forest": {
+    "macro_f1": 0.7763661036049255,
+    "weighted_f1": 0.9183836953276695,
+    "accuracy": 0.9277011308934289,
+    "attack_vs_benign": {
+      "precision": 0.9716130173328617,
+      "recall": 0.8995415097429179,
+      "f1": 0.9341892696199303
+    }
+  },
+  "isolation_forest": {
+    "attack_vs_benign": {
+      "precision": 0.5642857142857143,
+      "recall": 0.11318978221712789,
+      "f1": 0.188557010365521
+    }
+  },
+  "note": "Test set keeps the capped class mix from sample_data.py, not real-world prevalence."
+}

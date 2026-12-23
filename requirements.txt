@@ -22,3 +22,5 @@ sentence-transformers
 
 # Dashboard
 streamlit
+
+google-genai
