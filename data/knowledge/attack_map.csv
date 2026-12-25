@@ -1,16 +1,16 @@
-﻿label,attack_family,tool_or_note,primary_technique_id,technique_name,secondary_technique_ids,confidence,rationale,verified
+label,attack_family,tool_or_note,primary_technique_id,technique_name,secondary_technique_ids,confidence,rationale,verified
 Benign,none,Normal traffic,,,,n/a,Not an attack; no technique.,
-DDOS attack-HOIC,Denial of Service,HOIC HTTP flood (multi-threaded),T1499.002,Endpoint DoS: Service Exhaustion Flood,T1498.001,medium,HTTP flood against a web service exhausts the service rather than the link. T1498.001 is a plausible alternative if you treat it as a pure network flood.,
-DDoS attacks-LOIC-HTTP,Denial of Service,LOIC HTTP flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1498.001,medium,Same reasoning as HOIC: application-layer HTTP flood.,
-DDOS attack-LOIC-UDP,Denial of Service,LOIC UDP flood,T1498.001,Network DoS: Direct Network Flood,,high,UDP packet flood aimed at saturating the target network path.,
-DoS attacks-Hulk,Denial of Service,HULK unique-URL HTTP flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499.003,medium,HTTP GET flood with randomised URLs to defeat caching.,
-DoS attacks-GoldenEye,Denial of Service,GoldenEye HTTP keep-alive flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,,medium,HTTP keep-alive/no-cache requests exhaust the web service.,
-DoS attacks-SlowHTTPTest,Denial of Service,Slow HTTP (slow headers/body),T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499,low,Slow-rate attack holds connections open. Check whether the technique description fits; fall back to the parent T1499.,
-DoS attacks-Slowloris,Denial of Service,Slowloris partial-request attack,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499,low,Keeps many half-open HTTP connections. Same caveat as SlowHTTPTest.,
-Bot,Command and Control,Botnet traffic (Zeus/Ares style),T1071.001,Application Layer Protocol: Web Protocols,T1105,low,"Infected hosts talk to a C2 server over HTTP. The label is traffic from a bot, so C2 is the best fit. Check T1105 (file download) too.",
-FTP-BruteForce,Credential Access,Patator FTP login guessing,T1110.001,Brute Force: Password Guessing,,high,Repeated FTP login attempts with guessed passwords.,
-SSH-Bruteforce,Credential Access,Patator SSH login guessing,T1110.001,Brute Force: Password Guessing,,high,Repeated SSH login attempts with guessed passwords.,
-Brute Force -Web,Credential Access,Web login guessing (DVWA-style),T1110.001,Brute Force: Password Guessing,T1190,medium,Guessing passwords on a web login form.,
-Brute Force -XSS,Initial Access,Cross-site scripting against a web app,T1190,Exploit Public-Facing Application,,low,"Label is oddly named (Brute Force - XSS). XSS is a web application exploit, so T1190 fits best. Confirm.",
-SQL Injection,Initial Access,SQL injection against a web app,T1190,Exploit Public-Facing Application,,high,SQL injection is a classic exploit of a public-facing application.,
-Infilteration,Discovery / Execution,Internal infiltration: Nmap scan after a malicious download (note the dataset's spelling),T1046,Network Service Discovery,T1105,low,"The scenario scans the network from a compromised host after a file download. Multi-stage, so lower confidence.",
+DDOS attack-HOIC,Denial of Service,HOIC HTTP flood (multi-threaded),T1499.002,Endpoint DoS: Service Exhaustion Flood,T1498.001,medium,HTTP flood against a web service exhausts the service rather than the link. T1498.001 is a plausible alternative if you treat it as a pure network flood.,yes
+DDoS attacks-LOIC-HTTP,Denial of Service,LOIC HTTP flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1498.001,medium,Same reasoning as HOIC: application-layer HTTP flood.,yes
+DDOS attack-LOIC-UDP,Denial of Service,LOIC UDP flood,T1498.001,Network DoS: Direct Network Flood,,high,UDP packet flood aimed at saturating the target network path.,yes
+DoS attacks-Hulk,Denial of Service,HULK unique-URL HTTP flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499.003,medium,HTTP GET flood with randomised URLs to defeat caching.,yes
+DoS attacks-GoldenEye,Denial of Service,GoldenEye HTTP keep-alive flood,T1499.002,Endpoint DoS: Service Exhaustion Flood,,medium,HTTP keep-alive/no-cache requests exhaust the web service.,yes
+DoS attacks-SlowHTTPTest,Denial of Service,Slow HTTP (slow headers/body),T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499,low,Slow-rate attack holds connections open. Check whether the technique description fits; fall back to the parent T1499.,yes
+DoS attacks-Slowloris,Denial of Service,Slowloris partial-request attack,T1499.002,Endpoint DoS: Service Exhaustion Flood,T1499,low,Keeps many half-open HTTP connections. Same caveat as SlowHTTPTest.,yes
+Bot,Command and Control,Botnet traffic (Zeus/Ares style),T1071.001,Application Layer Protocol: Web Protocols,T1105,low,"Infected hosts talk to a C2 server over HTTP. The label is traffic from a bot, so C2 is the best fit. Check T1105 (file download) too.",yes
+FTP-BruteForce,Credential Access,Patator FTP login guessing,T1110.001,Brute Force: Password Guessing,,high,Repeated FTP login attempts with guessed passwords.,yes
+SSH-Bruteforce,Credential Access,Patator SSH login guessing,T1110.001,Brute Force: Password Guessing,,high,Repeated SSH login attempts with guessed passwords.,yes
+Brute Force -Web,Credential Access,Web login guessing (DVWA-style),T1110.001,Brute Force: Password Guessing,T1190,medium,Guessing passwords on a web login form.,yes
+Brute Force -XSS,Initial Access,Cross-site scripting against a web app,T1190,Exploit Public-Facing Application,,low,"Label is oddly named (Brute Force - XSS). XSS is a web application exploit, so T1190 fits best. Confirm.",yes
+SQL Injection,Initial Access,SQL injection against a web app,T1190,Exploit Public-Facing Application,,high,SQL injection is a classic exploit of a public-facing application.,yes
+Infilteration,Discovery / Execution,Internal infiltration: Nmap scan after a malicious download (note the dataset's spelling),T1046,Network Service Discovery,T1105,low,"The scenario scans the network from a compromised host after a file download. Multi-stage, so lower confidence.",yes
