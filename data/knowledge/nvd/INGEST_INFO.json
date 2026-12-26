@@ -1,0 +1,12 @@
+{
+  "ingested_on": "2026-12-26",
+  "years": [
+    2025,
+    2026
+  ],
+  "min_cvss": 7.0,
+  "cves_scanned": 164792,
+  "cves_stored": 82345,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "source": "fkie-cad/nvd-json-data-feeds (official NVD data)"
+}

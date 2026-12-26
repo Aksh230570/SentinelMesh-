@@ -124,7 +124,7 @@ def check_mapping(all_ids):
         print("(skipping mapping check: data/knowledge/attack_map.csv not found)")
         return
     problems = 0
-    with MAP_PATH.open(encoding="utf-8") as f:
+    with MAP_PATH.open(encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
             wanted = [row["primary_technique_id"]] + re.split(
                 r"[;, ]+", row.get("secondary_technique_ids") or ""
