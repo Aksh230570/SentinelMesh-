@@ -1,0 +1,8 @@
+{
+  "mode": "llm_rewrite",
+  "queries": 28,
+  "hit@1": 0.607,
+  "hit@3": 0.75,
+  "hit@5": 0.75,
+  "mrr": 0.667
+}
