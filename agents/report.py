@@ -42,7 +42,9 @@ ID_RE = re.compile("|".join(f"(?:{p})" for p in ID_PATTERNS))
 SYSTEM = (
     "You are a SOC report writer. You write ONLY from the findings provided. "
     "Never add facts, IDs, IPs, CVEs or technique numbers that are not in the findings. "
-    "Cite evidence inline with its ID in square brackets. Reply with JSON only."
+    "Cite evidence inline with its ID in square brackets. Cite ONLY evidence IDs "
+    "(ATT&CK techniques, CVEs, ATT&CK groups, NIST controls); never cite section names, "
+    "agent names or the alert id. Reply with JSON only."
 )
 
 PROMPT = """Findings for one security alert (JSON):
@@ -53,7 +55,7 @@ Allowed evidence IDs (cite ONLY these): {allowed}
 Write:
 1. "summary": 4-6 sentences for a SOC analyst: what happened, how serious it is and why,
    which ATT&CK technique(s), which vulnerabilities/threat groups are relevant, and the
-   risk level. Put the supporting ID in square brackets after each claim that has one.
+   risk level. State only what the findings say; do not speculate about attacker intent. Put the supporting ID in square brackets after each claim that has one.
    If a finding is "unknown" or empty, say so; do not guess.
 2. "recommended_actions": 3-5 short imperative actions (e.g. block, patch, review logs).
    These are PROPOSALS that need human approval. Cite an ID where one applies.
