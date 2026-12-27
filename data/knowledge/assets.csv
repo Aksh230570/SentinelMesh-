@@ -1,0 +1,7 @@
+host,role,software,criticality,patch_status,source_note
+ubuntu-web-server,Linux web server (brute-force and web-attack victim),Ubuntu Linux;Apache HTTP Server;PHP;MySQL;OpenSSH,high,unpatched,"CIC-IDS2018 page Table 1: 'Ubuntu 16.4 (Web Server)'; DVWA is PHP/MySQL. OpenSSH inferred from the SSH brute-force attack. Patch status assumed: deliberately vulnerable testbed."
+ubuntu-apache,Linux Apache server (DoS victim),Ubuntu Linux;Apache HTTP Server,high,unpatched,"CIC-IDS2018 page Table 1: 'Ubuntu 16.4 (Apache)'. Patch status assumed."
+ubuntu-openssl,Linux server with vulnerable OpenSSL (Heartbleed victim),Ubuntu Linux;OpenSSL,high,unpatched,"CIC-IDS2018 page: 'Ubuntu 12.04 (Open SSL)', OpenSSL 1.0.1f compiled. Not one of our 14 attack classes; kept for completeness."
+windows-vista,Windows Vista workstation (infiltration and botnet victim),Windows Vista;Adobe Acrobat Reader,medium,unpatched,"CIC-IDS2018 page: infiltration on 'Windows Vista and Macintosh'; exploited app Adobe Acrobat Reader 9. Patch status assumed."
+windows-10,Windows 10 workstation (botnet and DDoS victim),Windows 10,medium,unpatched,"CIC-IDS2018 page: botnet and DDoS victims include Windows 10 (32/64-bit). Patch status assumed."
+windows-8-1,Windows 8.1 workstation (botnet and DDoS victim),Windows 8.1,medium,unpatched,"CIC-IDS2018 page: botnet and DDoS victims include Windows 8.1. Patch status assumed."
