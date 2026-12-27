@@ -89,7 +89,7 @@ def _describe_ip(ip: str) -> str:
     try:
         a = ipaddress.ip_address(ip)
     except ValueError:
-        return "not a valid IP address"
+        return "address not available in the dataset"
     return "private (internal) address" if a.is_private else "public address"
 
 
