@@ -19,3 +19,5 @@ data/knowledge/chroma/
 
 data/knowledge/mitre_attack/*.json
 data/knowledge/nvd/*.xz
+node_modules/
+frontend/dist/
